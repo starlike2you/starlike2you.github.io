@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starlike2you.github.io/portfolio/sitemap.xml
